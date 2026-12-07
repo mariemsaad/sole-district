@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop — SOLE DISTRICT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="shop">
+<div id="app-header"></div>
+<main id="page">
+
+<section class="page-h"><p class="eyebrow">SOLE DISTRICT</p><h1 id="shopTitle">SHOP ALL</h1></section>
+<section class="shop"><aside class="filters" id="filters"><div class="f-top"><h3>FILTERS</h3><button class="link" id="clearF">Clear all</button></div>
+ <div id="fBrand" class="fg"></div><div id="fSub" class="fg"></div><div id="fSize" class="fg"></div><div id="fColor" class="fg"></div>
+ <div class="fg"><h4>Max price: <span id="pv">$200</span></h4><input type="range" id="fPrice" min="20" max="200" step="5" value="200"></div></aside>
+ <div class="shop-main"><div class="toolbar"><button class="btn ghost sm" id="fToggle">FILTERS</button><input id="shopSearch" type="search" placeholder="Search products…"><span id="count"></span>
+  <select id="sort"><option value="newest">Newest</option><option value="popular">Popularity</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+  <div class="grid g3" id="grid"></div><div class="center"><button class="btn ghost magnetic" id="more">LOAD MORE</button></div></div></section>
+</main>
+<div id="app-footer"></div>
+<script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/wishlist.js"></script><script src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout — SOLE DISTRICT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="checkout">
+<div id="app-header"></div>
+<main id="page">
+<section class="page-h"><p class="eyebrow">SECURE</p><h1>CHECKOUT</h1></section><form id="coForm" class="checkout">
+<div class="co-main">
+<fieldset><legend>1 · Customer information</legend><div class="two"><input name="first" placeholder="First name" required><input name="last" placeholder="Last name" required></div><div class="two"><input type="email" name="email" placeholder="Email" required><input type="tel" name="phone" placeholder="Phone" required></div></fieldset>
+<fieldset><legend>2 · Shipping address</legend><input name="address" placeholder="Street address" required><div class="two"><input name="city" placeholder="City" required><input name="zip" placeholder="Postal code" required></div>
+<select name="country"><option>Morocco</option><option>France</option><option>Spain</option><option>United Kingdom</option><option>United States</option></select></fieldset>
+<fieldset><legend>3 · Delivery method</legend>
+<label class="opt"><input type="radio" name="ship" value="standard" checked><span><b>Standard</b> 3–5 days · Free over $150</span></label>
+<label class="opt"><input type="radio" name="ship" value="express"><span><b>Express</b> 1–2 days · $18</span></label>
+<label class="opt"><input type="radio" name="ship" value="pickup"><span><b>Store pickup</b> Casablanca · Free</span></label></fieldset>
+<fieldset><legend>4 · Payment</legend>
+<label class="opt"><input type="radio" name="pay" value="card" checked><span><b>Credit / debit card</b></span></label>
+<label class="opt"><input type="radio" name="pay" value="paypal"><span><b>PayPal</b></span></label>
+<label class="opt"><input type="radio" name="pay" value="cod"><span><b>Cash on delivery</b></span></label>
+<div class="pay-panel on" data-p="card"><!-- PAYMENT PROVIDER MOUNT: replace with Stripe Elements / Adyen Drop-in etc. -->
+<div id="payment-mount"><input placeholder="Card number" disabled><div class="two"><input placeholder="MM / YY" disabled><input placeholder="CVC" disabled></div><small class="muted">Interface only — no payment is processed. Connect your provider here.</small></div></div>
+<div class="pay-panel" data-p="paypal"><p class="muted">PayPal button mounts here (provider integration pending).</p></div><div class="pay-panel" data-p="cod"><p class="muted">Pay in cash when your order arrives.</p></div></fieldset>
+<button class="btn solid magnetic full" type="submit">PLACE ORDER</button></div>
+<aside class="summary"><h3>ORDER SUMMARY</h3><div id="coItems"></div><div id="coSum"></div></aside></form>
+</main>
+<div id="app-footer"></div>
+<script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/wishlist.js"></script><script src="js/main.js"></script>
+</body></html>
